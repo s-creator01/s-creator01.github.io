@@ -7,6 +7,7 @@
     "platform": "Android",
     "model": "Free + optional Pro",
     "logo": "/assets/superpotli-mark.webp",
+    "legal": "https://s-creator01.github.io/superpotli-privacy/",
     "short": "185 everyday tools that work offline on Android.",
     "description": "An offline Android toolkit for PDFs, photos, videos, audio, text, calculators and more.",
     "detail": "SuperPotli brings 185 tools across 12 categories together on your phone. Merge a PDF, resize a photo, trim a video or make a quick calculation. The tools process your files on your device.",
