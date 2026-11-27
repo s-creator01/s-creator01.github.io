@@ -1,5 +1,31 @@
 [
   {
+    "id": "superpotli",
+    "slug": "superpotli",
+    "name": "SuperPotli",
+    "status": "Coming soon",
+    "platform": "Android",
+    "model": "Free + optional Pro",
+    "logo": "/assets/superpotli-mark.webp",
+    "short": "185 everyday tools that work offline on Android.",
+    "description": "An offline Android toolkit for PDFs, photos, videos, audio, text, calculators and more.",
+    "detail": "SuperPotli brings 185 tools across 12 categories together on your phone. Merge a PDF, resize a photo, trim a video or make a quick calculation. The tools process your files on your device.",
+    "sections": [
+      {
+        "heading": "145 free tools",
+        "body": "Use everyday tools such as Merge PDF, Resize Image, Word Counter and Calculator. Select media and batch tools have limits in the free version."
+      },
+      {
+        "heading": "40 tools in optional Pro",
+        "body": "A one-time Google Play purchase unlocks tools such as PDF to Word, Remove Background and Whiteboard, and raises or removes the limits on selected free tools. No subscription."
+      },
+      {
+        "heading": "Offline by design",
+        "body": "The tools run on your phone. SuperPotli has no ads, accounts or tracking. Google Play handles payments for Pro."
+      }
+    ]
+  },
+  {
     "id": "remind",
     "slug": "s-remind",
     "number": "01",
@@ -88,7 +114,9 @@
         "heading": "Open source",
         "body": "The public source is available on GitHub. Project-owned code is licensed under AGPL-3.0-only; third-party components have their own notices and licenses."
       }
-    ]
+    ],
+    "model": "Free · Open source",
+    "logo": "/assets/scraft-browser-mark.png"
   },
   {
     "id": "learn",
