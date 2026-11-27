@@ -7,6 +7,11 @@
     "platform": "Android",
     "model": "Free + optional Pro",
     "logo": "/assets/superpotli-mark.webp",
+    "home_feature": {
+      "artwork": "/assets/superpotli-feature.webp",
+      "headline": "185 offline tools for Android",
+      "pricing": "145 free · 40 with one-time Pro"
+    },
     "website": "https://s-creator01.github.io/superpotli-privacy/product/",
     "legal": "https://s-creator01.github.io/superpotli-privacy/",
     "short": "185 everyday tools that work offline on Android.",
@@ -31,12 +36,12 @@
     "id": "remind",
     "slug": "s-remind",
     "number": "01",
-    "name": "S Remind",
+    "name": "Reminders & Habits",
     "status": "In development",
     "platform": "Android",
-    "short": "Reminders, notes & habits — thoughtfully together.",
+    "short": "Plan reminders and build daily habits.",
     "description": "An offline Android app for reminders, notes, habits, Flow focus sessions, and privacy-focused tools.",
-    "detail": "S Remind brings reminders, notes, habits and focus sessions together in an Android app designed for offline use.",
+    "detail": "Reminders & Habits brings reminders, notes, habits and focus sessions together in an Android app designed for offline use.",
     "sections": [
       {
         "heading": "Reminders and calendar",
@@ -60,26 +65,52 @@
       },
       {
         "heading": "Availability",
-        "body": "S Remind is in development. The features described here are based on the current app preview; release details and download links will be added when available."
+        "body": "Reminders & Habits is in development. The features described here are based on the current app preview; release details and download links will be added when available."
       }
-    ]
+    ],
+    "logo": "/assets/reminders-calendar.webp",
+    "home_feature": {
+      "headline": "Plan reminders and build daily habits."
+    }
   },
   {
     "id": "stech",
     "slug": "s-tech",
     "number": "02",
-    "name": "S-tech",
+    "name": "Personal Finance Tracker",
     "status": "In development",
     "platform": "Android",
-    "short": "A simpler way to keep an eye on your money.",
+    "short": "Track income, expenses and savings.",
     "description": "An offline Android money manager and personal finance tracker.",
-    "detail": "S-tech is designed to help organize personal finances on Android. It is in development, and official release information will be added here when available."
+    "detail": "Personal Finance Tracker is designed to help organize personal finances on Android. It is in development, and official release information will be added here when available.",
+    "logo": "/assets/finance-wallet.webp",
+    "home_feature": {
+      "headline": "Track income, expenses and savings."
+    },
+    "sections": [
+      {
+        "heading": "Income and expenses",
+        "body": "Record what comes in and goes out, and review your transactions in one place."
+      },
+      {
+        "heading": "Accounts and savings",
+        "body": "See account balances, savings, and outstanding liabilities together."
+      },
+      {
+        "heading": "Upcoming payments",
+        "body": "See upcoming bills and loan payments on the home screen."
+      }
+    ]
   },
   {
     "id": "craft",
     "slug": "s-craft",
     "number": "03",
     "name": "S-Craft Tools",
+    "home_feature": {
+      "headline": "Free, open-source browser tools.",
+      "supporting_text": "PDF, image, video and more."
+    },
     "status": "Live",
     "platform": "Web",
     "short": "PDF, image, video & more useful tools.",
@@ -124,12 +155,12 @@
     "id": "learn",
     "slug": "s-learn-auto",
     "number": "04",
-    "name": "S Learn Auto",
+    "name": "Industrial Automation Learning",
     "status": "Live",
     "platform": "Web",
-    "short": "Learn industrial automation, step by step.",
+    "short": "Learn automation through practical circuits.",
     "description": "A self-paced learning platform for industrial automation, with a structured roadmap, practical projects and study resources.",
-    "detail": "S Learn Auto helps learners move from electrical foundations toward industrial control systems through a structured, self-paced roadmap.",
+    "detail": "Industrial Automation Learning helps learners move from electrical foundations toward industrial control systems through a structured, self-paced roadmap.",
     "website": "https://slearnauto.com/",
     "sections": [
       {
@@ -148,6 +179,11 @@
         "heading": "Who it is for",
         "body": "The roadmap is designed for self-paced study, whether you are beginning with electrical concepts or building knowledge of industrial control systems. It does not replace formal qualifications or equipment-specific instructions."
       }
-    ]
+    ],
+    "logo": "/assets/automation-circuit.webp",
+    "home_feature": {
+      "headline": "Learn automation through practical circuits.",
+      "status": "Web platform"
+    }
   }
 ]

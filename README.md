@@ -4,4 +4,4 @@ S Projects brings together useful apps, learning resources, and tools for everyd
 
 **Website:** [s-creator01.github.io](https://s-creator01.github.io/)
 
-This repository contains the S Projects website. Project information and links will be updated as the collection grows.
+The homepage introduces the full collection in one scrolling page. Each project card links to its own product information or live tools. App downloads are provided on the individual product pages when available.

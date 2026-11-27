@@ -1,7 +1,46 @@
-const menu=document.querySelector('.menu-toggle');const nav=document.querySelector('#navigation');
-if(menu&&nav){menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.setAttribute('aria-expanded','false');nav.classList.remove('open')}})}
-const theme=document.querySelector('.theme-toggle');
-function setTheme(dark){document.documentElement.classList.toggle('dark',dark);if(theme){theme.setAttribute('aria-pressed',String(dark));theme.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');theme.innerHTML=dark?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.2A8.3 8.3 0 0 1 9.8 3.2 8.5 8.5 0 1 0 20.8 14.2Z"/></svg>' }}
-try{setTheme(localStorage.getItem('sprojects-theme')==='dark')}catch(e){setTheme(false)}
-if(theme)theme.addEventListener('click',()=>{const dark=!document.documentElement.classList.contains('dark');setTheme(dark);try{localStorage.setItem('sprojects-theme',dark?'dark':'light')}catch(e){}});
-document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('.home-grid [data-category]').forEach(card=>{card.hidden=filter!=='all'&&card.dataset.category!==filter})}));
+const theme = document.querySelector('.theme-toggle');
+const themeIcon = theme.querySelector('.theme-toggle-icon');
+const themeLabel = theme.querySelector('.theme-toggle-label');
+const moon = themeIcon.innerHTML;
+const sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>';
+const themeKey = 'sprojects-theme';
+
+function setTheme(dark) {
+  document.documentElement.classList.toggle('dark', dark);
+  theme.setAttribute('aria-pressed', String(dark));
+  theme.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+  themeIcon.innerHTML = dark ? sun : moon;
+  themeLabel.textContent = dark ? 'Light mode' : 'Dark mode';
+}
+
+try {
+  setTheme(localStorage.getItem(themeKey) === 'dark');
+} catch {
+  setTheme(false);
+}
+theme.addEventListener('click', () => {
+  const dark = !document.documentElement.classList.contains('dark');
+  setTheme(dark);
+  try {
+    localStorage.setItem(themeKey, dark ? 'dark' : 'light');
+  } catch {
+    // Theme still works when local storage is unavailable.
+  }
+});
+
+const filters = document.querySelector('.filters');
+if (filters) {
+  const options = [...filters.querySelectorAll('[data-filter]')];
+  const cards = [...document.querySelectorAll('.home-grid [data-category]')];
+  for (const option of options) {
+    option.addEventListener('click', () => {
+      for (const button of options) {
+        button.setAttribute('aria-pressed', String(button === option));
+      }
+      for (const card of cards) {
+        card.hidden = option.dataset.filter !== 'all' && card.dataset.category !== option.dataset.filter;
+      }
+    });
+  }
+  filters.hidden = false;
+}
