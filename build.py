@@ -26,7 +26,9 @@ def card(p):
  category={'superpotli':'apps','remind':'apps','stech':'apps','craft':'tools','learn':'learning'}[p['id']]
  subtitles={'remind':'OFFLINE NOTES & HABITS','stech':'PERSONAL FINANCE','craft':'BROWSER TOOLS','learn':'PLC & ELECTRICAL','superpotli':'OFFLINE ANDROID TOOLS'}
  tags={'remind':'<div class="availability"><div><span>Release status</span><strong>In development</strong></div><div class="status-track" aria-hidden="true"></div></div>', 'stech':'<div class="availability"><div><span>Release status</span><strong>In development</strong></div><div class="status-track" aria-hidden="true"></div></div>', 'learn':'<div class="feature-tags"><span>Automation</span><span>PLC concepts</span><span>Learning</span></div>', 'craft':'<div class="feature-tags"><span>PDF Tools</span><span>Image Tools</span><span>Video Tools</span><span>Audio Tools</span></div>'}
- details=f'<a class="card-detail" href="/projects/{p["slug"]}/">Details <span aria-hidden="true">→</span></a>'
+ details_url = p.get("website") if p["id"] == "superpotli" else None
+ details_url = details_url or f'/projects/{p["slug"]}/'
+ details=f'<a class="card-detail" href="{esc(details_url)}">Details <span aria-hidden="true">→</span></a>'
  model=f'<div class="feature-tags project-model"><span>{esc(p["platform"])}</span><span>{esc(p["model"])}</span></div>' if p.get('model') else ''
  if p['id']=='superpotli':
   links=details
